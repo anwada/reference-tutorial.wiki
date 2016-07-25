@@ -1,9 +1,9 @@
 7/19/16
-*Overview
+--Overview--
 -This website helps patrons through cross-disciplinary issues with accessing the resources. For more in-depth help for each discipline, refer patrons to our wonderful staff librarians and online study guides. 
 -Audience: For reference desk workers and ultimately the patrons
 ****************
-*Content
+--Content--
 What’s the difference between the book catalog and discovery search bar? 
 Digital resources: How do I find online articles? 
 Evaluation: 
@@ -12,7 +12,7 @@ How do I know the authority of this author/article?
 Online resource troubleshooting: I can’t find this article but it’s supposed to be here. 
 Off-campus log in troubleshooting: Why can’t I access this off campus? 
 ***************
-*Structure
+--Structure--
 Navigation bar: Home, About
 Home 
 	One-sentence description 
@@ -20,7 +20,7 @@ Home
 About
 	More background info, contact information 
 ***************
-*Basic Layout
+--Basic Layout--
 Home
 Accessing Library Resources at Simmons
 Nav bar
