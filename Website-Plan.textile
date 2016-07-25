@@ -1,0 +1,46 @@
+7/19/16
+*Overview
+-This website helps patrons through cross-disciplinary issues with accessing the resources. For more in-depth help for each discipline, refer patrons to our wonderful staff librarians and online study guides. 
+-Audience: For reference desk workers and ultimately the patrons
+****************
+*Content
+What’s the difference between the book catalog and discovery search bar? 
+Digital resources: How do I find online articles? 
+Evaluation: 
+How do I tell from the citation whether it’s a book or article?
+How do I know the authority of this author/article?
+Online resource troubleshooting: I can’t find this article but it’s supposed to be here. 
+Off-campus log in troubleshooting: Why can’t I access this off campus? 
+***************
+*Structure
+Navigation bar: Home, About
+Home 
+	One-sentence description 
+	Quick links to questions (icons with how do I…?)
+About
+	More background info, contact information 
+***************
+*Basic Layout
+Home
+Accessing Library Resources at Simmons
+Nav bar
+This  website aims to help patrons through cross-disciplinary issues with accessing the resources. For more in-depth help for each discipline, refer patrons to our wonderful staff librarians and online study guides.
+	Help! I can’t…
+1.	Find an article that I know the title/citation for
+2.	Find an article that fits my topic (how to use database, search using Boolean and subject terms)
+3.	Log in (how to log in, including use Simmons gmail username. EBSCO login different)
+4.	Get my browser to display this article (clear cache)
+5.	Tell if this resource is any good (evaluating authority of author/resource)
+6.	Tell from the citation whether this is a book or article
+7.	Tell the difference between the homepage search bar and online catalog
+
+Q1
+Help! I can’t…
+Find an article that I know the title/citation for
+1.	Go to homepage
+2.	Type in the article title in quotes 
+OR
+1.	Go to homepage
+2.	Go to find a journal 
+3.	Find journal
+4.	Search for title of article OR go through year, volume etc. (most precise – if you can’t find it this way, it’s not at Simmons.)
